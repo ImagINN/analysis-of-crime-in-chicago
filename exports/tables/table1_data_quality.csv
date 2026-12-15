@@ -1,0 +1,15 @@
+Check,Result,Decision
+Raw records downloaded (2017–2024),"1,987,879","Portal API, accessed 15 Dec 2026"
+Records outside 2017–2024,0,Removed
+Duplicate record ids,0,None found
+Repeated case numbers (homicide victims),476 records / 221 cases,Kept: one record per victim (portal documentation)
+District written without zero padding ('16'),16,Recoded to '016'
+"District outside the 22 police districts (031, 061, missing)","1,894",Kept in citywide totals; excluded from district comparisons
+Old primary-type label (CRIM SEXUAL ASSAULT),"3,845",Merged into CRIMINAL SEXUAL ASSAULT
+Old location-description spellings,"146,509",Merged into the newer label (35 pairs)
+Missing location description,"10,996 (0.55%)",Set to 'UNKNOWN'
+Missing coordinates,"35,735 (1.80%)",Not used (no mapping)
+Days / months without records,0 / 0,"Time index complete (2,922 days, 96 months)"
+Records dated 1st of month at 00:00,"6,939 (0.35%)",Estimated dates; monthly grain avoids the daily spike
+Months outside IQR bounds (level),0,No monthly data errors; anomalies assessed on seasonal residuals
+Final analysis records,"1,987,879",96 monthly time points
