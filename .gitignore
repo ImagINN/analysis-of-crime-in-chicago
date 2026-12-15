@@ -15,3 +15,5 @@ venv/
 
 # Intermediate report build
 docs/report/report.html
+docs/report/student.json
+docs/report/report.pdf

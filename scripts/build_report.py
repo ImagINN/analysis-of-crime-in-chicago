@@ -3,8 +3,11 @@
 Counts the words of the main text (Introduction to Conclusion, excluding captions,
 tables, references and appendices), writes it into the cover, converts the
 Markdown to HTML with pandoc and prints the HTML to PDF with headless Chrome.
+Student name and ID are read from docs/report/student.json
+({"name": "...", "id": "..."}), which is not tracked by git.
 Requires pandoc and Google Chrome/Chromium (path via CHROME env var).
 """
+import json
 import os
 import re
 import subprocess
@@ -30,6 +33,12 @@ def main() -> None:
     n = count_words(md)
     tmp = REPORT_DIR / "_build.md"
     md = md.replace("[WORD_COUNT]", f"{n:,}")
+    # Student details are kept in an untracked local file (docs/report/student.json),
+    # so they are not published with the repository.
+    info_file = REPORT_DIR / "student.json"
+    if info_file.exists():
+        info = json.loads(info_file.read_text(encoding="utf-8"))
+        md = md.replace("[STUDENT_NAME]", info["name"]).replace("[STUDENT_ID]", info["id"])
     # Wrap figure captions (lines starting with *Figure) in a styled block.
     md = re.sub(r"^(\*Figure .+\*)$", r"::: caption\n\1\n:::", md, flags=re.M)
     tmp.write_text(md, encoding="utf-8")
