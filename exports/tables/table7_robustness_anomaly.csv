@@ -1,0 +1,5 @@
+Rule,Months flagged,First,Last,Of which in 2020–21
+"Baseline z, |z| > 2",38,Jan 2017,Dec 2024,22
+"Baseline z, |z| > 2.5",34,Mar 2020,Dec 2024,22
+"Baseline z, |z| > 3",33,Mar 2020,Dec 2024,22
+"STL remainder, |z| > 3",1,Apr 2020,Apr 2020,1

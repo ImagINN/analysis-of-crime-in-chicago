@@ -20,3 +20,16 @@ Data: City of Chicago, "Crimes – 2001 to Present" (ijzp-q8t2), accessed 15 Dec
 - **Target:** number of reported incidents per calendar month (count).
 - **Periods:** pre-COVID 2017–2019 (36 months), COVID 2020–2021 (24 months), post-COVID 2022–2024 (36 months).
 - **Arrest share / domestic share:** arrests (or domestic-flagged incidents) in a period divided by all incidents in that period, × 100.
+
+## Key findings (Stage 3, notebooks 04 and 05)
+
+- Mean monthly incidents: 22,238 (pre-COVID) → 17,632 (COVID, −20.7%) → 21,227 (post-COVID, −4.5% vs pre-COVID). Per-day counts give the same changes (−20.8%, −4.6%).
+- Seasonality: July peak, February trough, swing of about 5,500 incidents; same shape in all periods (STL, period 12).
+- Anomaly rule: z = (observed − 2017–19 same-month mean) / SD of 2017–19 deviations (542); |z| > 3. Flags every month from March 2020 to August 2022 (30 months) plus three marginal months in 2023–24. Deepest: April 2020, −39%, z = −15.4. Thresholds 2.5 and 3 give the same months; STL-remainder rule flags only April 2020.
+- April 2020 breakdown: theft, battery and narcotics are more than half of the drop; narcotics −84%; weapons violations +7% (only increase).
+- Pre → COVID (−4,606/month): theft −1,914, battery −709, narcotics −583; weapons violations +268.
+- Pre → post (−1,011/month): motor vehicle theft +1,170 (+139%), weapons violations +243 (+53%), assault +184; narcotics −671 (−60%), theft −533, battery −476, burglary −302.
+- Districts: COVID drop largest in districts 1 and 18 (downtown); by 2022–24 districts 11 and 7 remain 20–30% below pre-COVID, districts 12, 19 and 2 are above it.
+- Arrest share 20.4% → 12.6%: crime-mix effect −2.6 pp, within-group effect −5.1 pp. Domestic share 19.2% → 22.3% (COVID) → 18.3%.
+- Location: RESIDENCE down and APARTMENT up after 2020; may partly be a labelling shift between two similar labels.
+- Driver robustness: single-year comparisons rank crime groups like the period means (Spearman 0.91 and 0.90).
