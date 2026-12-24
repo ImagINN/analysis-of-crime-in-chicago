@@ -27,7 +27,7 @@ The expected contribution is a reproducible, descriptive account of the level, t
 
 ## 2.1 Data source and scope
 
-The data come from the City of Chicago Data Portal dataset *Crimes – 2001 to Present* (identifier `ijzp-q8t2`), extracted by the Chicago Police Department from its CLEAR system and published as open data. The records for 2017–2024 were downloaded through the portal's public API on 15 December 2026 by `scripts/download_data.py` (1,987,879 records). The portal shows addresses only at block level and does not contain names or other personal identifiers; the analysis uses only aggregated counts, and coordinates and block addresses are dropped. Because the dataset is updated daily and old records can be reclassified, the access date is part of the result. All results were produced in Python (pandas, matplotlib, statsmodels, SciPy).
+The data come from the City of Chicago Data Portal dataset *Crimes – 2001 to Present* (identifier `ijzp-q8t2`), extracted by the Chicago Police Department from its CLEAR system and published as open data. The records for 2017–2024 were downloaded through the portal's public API on 15 December 2026 (1,987,879 records). The portal shows addresses only at block level and does not contain names or other personal identifiers; the analysis uses only aggregated counts, and coordinates and block addresses are dropped. Because the dataset is updated daily and old records can be reclassified, the access date is part of the result. All results were produced in Python (pandas, matplotlib, statsmodels, SciPy).
 
 The **observation unit** is one reported incident. The portal documents one exception: homicides have one record per victim. The **time variable** is the incident `date` (date and time of occurrence, "sometimes a best estimate" according to the portal). The **time grain** is the calendar month, January 2017 to December 2024, giving 96 time points: 36 pre-COVID months (2017–2019), 24 COVID months (2020–2021) and 36 post-COVID months (2022–2024). The periods use whole calendar years so that each contains complete seasonal cycles.
 
@@ -242,7 +242,7 @@ USAFacts. (2023). *Car thefts are on the rise: Which cities have seen the bigges
 
 # Appendix: additional figures
 
-All figures are produced by the notebooks in `notebooks/` and saved in `exports/figures/`.
+All figures are produced by the analysis code and saved with the exported figures.
 
 ![Yearly totals.](../../exports/figures/fig02_yearly_totals.png)
 
