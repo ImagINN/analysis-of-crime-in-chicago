@@ -39,6 +39,9 @@ def main() -> None:
     if info_file.exists():
         info = json.loads(info_file.read_text(encoding="utf-8"))
         md = md.replace("[STUDENT_NAME]", info["name"]).replace("[STUDENT_ID]", info["id"])
+    # Optional section from an untracked local file (docs/report/ai_statement.md).
+    statement = REPORT_DIR / "ai_statement.md"
+    md = md.replace("[AI_STATEMENT]", statement.read_text(encoding="utf-8").strip() if statement.exists() else "")
     # Wrap figure captions (lines starting with *Figure) in a styled block.
     md = re.sub(r"^(\*Figure .+\*)$", r"::: caption\n\1\n:::", md, flags=re.M)
     tmp.write_text(md, encoding="utf-8")

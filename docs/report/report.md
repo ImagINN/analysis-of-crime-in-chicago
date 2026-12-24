@@ -238,6 +238,8 @@ Cohen, L. E., & Felson, M. (1979). Social change and crime rate trends: A routin
 
 USAFacts. (2023). *Car thefts are on the rise: Which cities have seen the biggest increases?* https://usafacts.org/articles/car-thefts/
 
+[AI_STATEMENT]
+
 # Appendix: additional figures
 
 All figures are produced by the notebooks in `notebooks/` and saved in `exports/figures/`.
