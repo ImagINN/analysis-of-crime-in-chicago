@@ -5,10 +5,6 @@ subtitle: "DATS5008 Business Intelligence and Data Virtualization – Final Assi
 
 <div class="cover-meta">
 
-**Student name:** [STUDENT_NAME]  
-**Student ID:** [STUDENT_ID]  
-**Word count:** [WORD_COUNT] (excluding references, captions, tables and appendices)
-
 **Research question:** *How did the monthly number of reported crimes in Chicago change before (2017–2019), during (2020–2021) and after (2022–2024) the COVID-19 pandemic, and which crime types and police districts are associated with the most important changes?*
 
 </div>
